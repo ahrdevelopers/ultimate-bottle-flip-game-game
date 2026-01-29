@@ -1,0 +1,15 @@
+{
+    "name": "Bottle 3D Tap, Flip _ Jump",
+    "short_name": "Bottle 3D Tap, Flip _ Jump",
+    "start_url": "index.html",
+    "display": "fullscreen",
+    "background_color": "#FFFFFF",
+    "theme_color": "#fff",
+    "description": "Bottle 3D: Tap, Flip & Jump",
+    "icons": [{
+      "src": "TemplateData/icons/unity-logo-light.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }]
+  }
